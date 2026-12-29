@@ -2,7 +2,34 @@
 
 **Phase 07 · Public Beta** · Kerbal Space Program 1.12.5 (Windows)
 
-[中文](#中文) · [English](#english) · [下载 / Download Beta](https://github.com/NatSel-IV/Saturn-V-AS506-KSP-Mod/releases/tag/phase-07-beta)
+[中文](#中文) · [English](#english) · [实机展示 / Screenshots](#screenshots) · [GitHub Releases](https://github.com/NatSel-IV/Saturn-V-AS506-KSP-Mod/releases/tag/phase-07-beta) · [SpaceDock](https://spacedock.info/mod/5064/Saturn%20V%20AS-506%20-%20Apollo%2011%20%28Phase%2007%20Beta%29)
+
+![地球轨道 · Earth orbit — Phase 07 Beta in-game screenshot](screenshots/06-Earth-Orbit.png)
+
+**[免费下载 Beta / Download the Beta ZIP (153.6 MB)](https://github.com/NatSel-IV/Saturn-V-AS506-KSP-Mod/releases/download/phase-07-beta/AS506-Compatibility-07.zip)**
+
+*From the launchpad to lunar exploration and recovery. / 从发射台到月面探索与回收。*
+
+## Highlights / 特色展示
+
+| High-detail visual models / 高精度外观 | Columbia IVA / 哥伦比亚号指令舱内景 |
+| :---: | :---: |
+| ![F-1 model visual detail](screenshots/02-F-1.png) | ![Columbia basic IVA in-game view](screenshots/09-Columbia-IVA.png) |
+| F-1 发动机外观特写 · F-1 visual close-up | 基础座舱与仪表外观 · Basic cockpit and instrument models |
+
+<a id="screenshots"></a>
+
+## In-game gallery / MOD 实机展示
+
+| 01 · Saturn V on the pad / 土星五号整箭 | 06 · Earth orbit / 地球轨道 |
+| :---: | :---: |
+| ![Saturn V launchpad](screenshots/01-Saturn-V.png) | ![Earth orbit](screenshots/06-Earth-Orbit.png) |
+| **07 · Lunar orbit / 月球轨道** | **09 · Columbia IVA / 指令舱内景** |
+| ![Lunar orbit](screenshots/07-Lunar-Orbit.png) | ![Columbia IVA](screenshots/09-Columbia-IVA.png) |
+| **10 · Eagle landed / 鹰号月面着陆** | **12 · Recovery / 三伞回收** |
+| ![Eagle on lunar surface](screenshots/10-Eagle-Landed.png) | ![Three parachutes](screenshots/12-Three-Mains.png) |
+
+[查看全部原始截图 / Full-resolution screenshots](screenshots/) · All images are in-game screenshots supplied by the author. 以上均为作者提供的游戏实机截图。
 
 <a id="中文"></a>
 
@@ -60,4 +87,4 @@ SHA-256 (`AS506-Compatibility-07.zip`):
 
 ## Credits / 版权
 
-Project by **NatSel-IV**. Free beta download; copyright in original project assets is retained. Third-party trademarks and assets belong to their respective rights holders. This is an independent fan-made game modification, not an official KSP or NASA product. Third-party mods and test binaries are not included. The GitHub auto-generated source archives are repository documentation; download the named ZIP from Releases for the playable mod.
+Project by **NatSel-IV**. Free beta download; copyright in original project assets is retained. Third-party trademarks and assets belong to their respective rights holders. This is an independent fan-made game modification, not an official KSP or NASA product. Third-party mods and test binaries are not included. The GitHub auto-generated source archives contain repository documentation and screenshots; download the named ZIP from Releases for the playable mod.
