@@ -8,9 +8,13 @@
 
 ![Earth orbit](screenshots/06-Earth-Orbit.png)
 
-## Release highlights and limits
+## Features
 
-The 1:1 high-detail in-game AS-506 recreation includes 39 functional parts and seven player craft in Full, Columbia CSM and Eagle LM, both IVAs, and optional ML-1 and realistic volumetric plume visuals. Stock, RSS, RSS + FAR and RSS + FAR + RealHeat passed staged checks; a continuous lunar round trip is not yet validated and Phase 08 is deferred. FAR requires dedicated craft; full RealChute is unverified, IVA instruments are static, RSS peak entry loads are high, and plumes add GPU load.
+- 1:1 high-detail in-game AS-506 recreation; 39 functional parts and seven player craft in Full.
+- Columbia CSM and Eagle LM, with interior views in both cabins.
+- In-game staging, docking, lunar landing and capsule recovery.
+- Optional ML-1 launcher and realistic volumetric exhaust and moving smoke trails; Core runs independently.
+- Configurations for Stock, RSS, RSS + FAR and RSS + FAR + RealHeat.
 
 Free download; original copyright retained. AI-assisted development. GitHub's generated source archives contain public documentation and screenshots, not the playable installation.
 
@@ -25,7 +29,7 @@ Fly the three-stage Saturn V, turn Columbia around to dock and extract Eagle, th
 |Realistic-Plumes-Addon|Requires Core. Pressure-responsive exhaust, smoke and illumination|0 / 0|
 |Full|All three in one installation. Install once|39 / 7|
 
-Choose the stack in the [flight manual](docs/USER_MANUAL_V1.0.0_EN.md). Use the dedicated FAR variant with FAR. See [compatibility](docs/COMPATIBILITY_V1.0.0.md), [release notes](docs/RELEASE_NOTES_V1.0.0_EN.md) and [test coverage](docs/RELEASE_TEST_V1.0.0.md). A continuous lunar round trip remains untested.
+Choose the stack in the [flight manual](docs/USER_MANUAL_V1.0.0_EN.md). Use the dedicated FAR variant with FAR. Before playing, see [compatibility and known limitations](docs/COMPATIBILITY_V1.0.0.md) and [release notes (including test coverage)](docs/RELEASE_NOTES_V1.0.0_EN.md).
 
 [Project](https://github.com/NatSel-IV/Saturn-V-AS506-KSP-Mod) · [Report a bug](https://github.com/NatSel-IV/Saturn-V-AS506-KSP-Mod/issues). Include versions, components, craft, steps, expected and observed behavior, redacted KSP.log excerpts and screenshots. Keep private saves and game files out of reports.
 
