@@ -13,7 +13,7 @@
 - 1:1 高精度 AS-506 游戏模型；Full 包含 39 种功能零件及 7 艘正式玩家载具。
 - Columbia CSM、Eagle LM、双舱 IVA，以及游戏内分级、对接、着陆、回收玩法。
 - 可选 ML-1 发射塔和真实体积尾焰、动态烟迹；Core 可独立运行。
-- Stock、RSS、RSS + FAR、RSS + FAR + RealHeat 完成阶段验收（非连续往返验证）。FAR 需专用载具，完整 RealChute 未验收，IVA 仪表静态，RSS 再入峰值过载偏高，尾焰会增加 GPU 开销；Phase 08 延期至发布后。
+- 支持原版 Stock，以及 RSS、RSS + FAR、RSS + FAR + RealHeat 的对应游戏组合。
 
 免费公开下载、保留原创版权；AI 辅助开发。GitHub 自动生成的源码归档仅含公开文档与截图，游戏安装请下载上述命名 ZIP。
 
@@ -28,7 +28,7 @@
 |Realistic-Plumes-Addon|需 Core，增加气压响应喷流、烟迹和照明|0 / 0|
 |Full|以上三项一次安装，勿叠装|39 / 7|
 
-从[飞行手册](docs/USER_MANUAL_V1.0.0.md)选择整箭。FAR 请用专版。先看[兼容性与限制](docs/COMPATIBILITY_V1.0.0.md)、[版本说明](docs/RELEASE_NOTES_V1.0.0.md)及[验收范围](docs/RELEASE_TEST_V1.0.0.md)。连续登月往返尚未验证。
+从[飞行手册](docs/USER_MANUAL_V1.0.0.md)选择整箭；FAR 请用专版。使用前阅读[兼容性与已知限制](docs/COMPATIBILITY_V1.0.0.md)及[版本说明（含验收范围）](docs/RELEASE_NOTES_V1.0.0.md)。
 
 [项目主页](https://github.com/NatSel-IV/Saturn-V-AS506-KSP-Mod) · [问题反馈](https://github.com/NatSel-IV/Saturn-V-AS506-KSP-Mod/issues)。请提供版本、安装组合、载具、复现步骤、预期和实际情况，附脱敏 KSP.log 及截图。请勿上传个人存档或游戏文件。
 
